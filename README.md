@@ -68,7 +68,7 @@
 
 **Status:** Merged  
 **Pull Request:** [#6 – Cookie security check improvement](https://github.com/ayam04/fya/pull/6)
-
+</div>
 ---
 
 
