@@ -55,6 +55,21 @@
 
 ---
 
+## Open Source Contributions
+
+### FYA – Cookie Security Check Improvement
+
+- Contributed to [FYA](https://github.com/ayam04/fya), an open-source security scanning project.
+- Improved the existing `web.insecure_cookies` check.
+- Added separate findings for missing or misconfigured `HttpOnly`, `Secure`, and `SameSite` cookie attributes.
+- Improved CWE mapping for cookie security findings.
+- Updated tests and documentation based on maintainer feedback.
+
+**Status:** Merged  
+**Pull Request:** [#6 – Cookie security check improvement](https://github.com/ayam04/fya/pull/6)
+
+---
+
 
 <h2 align="center">Technical Skills</h2>
 <h4 align="center">Programming Languages</h3>
