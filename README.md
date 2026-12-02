@@ -55,7 +55,8 @@
 
 ---
 
-## Open Source Contributions
+<h2 align="center">Open Source Contributions</h2>
+<div align="left">
 
 ### FYA – Cookie Security Check Improvement
 
