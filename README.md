@@ -67,6 +67,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,git,github" />
   <img src="https://skills.syvixor.com/api/icons?i=jira" />
+  style="background-color: #1e1e1e; padding: 5px; border-radius: 6px;"
 </p>
 
 
