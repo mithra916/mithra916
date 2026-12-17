@@ -1,5 +1,4 @@
-
-<h1 align="center">  Hi 👋, I'm Loga Mithra</h1>
+<h1 align="center">  Hi 👋, </h1>
 <p align="center">
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
@@ -125,5 +124,3 @@
 <p align="center">
   <b><i>Focused on learning, building, and improving one step at a time</i></b>
 </p>
-
-
