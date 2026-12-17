@@ -52,8 +52,23 @@
        width="420" />
 </p>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500">
-<br><br>
-<p align="left">
+<h3 align="center">🤝 Connect With Me</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/logamithra916">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" height="35" />
+  </a>
+  <a href="https://medium.com/@loga2480.g">
+    <img src="https://cdn.simpleicons.org/medium/000000" width="35" height="35" />
+  </a>
+  <a href="mailto:logamithra09@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="35" height="35" />
+  </a>
+  <a href="https://buymeacoffee.com/_tresspasser_">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="35" alt="Buy Me a Coffee" />
+  </a>
+</p>
+
+<p align="center">
   <i>Curious mind. Continuous learner. Building, contributing, and growing every day. 🚀</i>
 </p>
