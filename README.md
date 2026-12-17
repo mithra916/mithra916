@@ -1,6 +1,6 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" />
 
-<h1 align="center">  Hi, I'm Loga Mithra👋 </h1>
+<h1 align="center">  Hi 👋, I'm Loga Mithra </h1>
 <p align="center">
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
@@ -65,28 +65,6 @@
 </p>
 
 
----
-
-## Connect with Me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/logamithra916">
-   <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-
-  <a href="mailto:logamithra09@gmail.com">
-     <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-
-  <a href="https://buymeacoffee.com/_tresspasser_">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" 
-       alt="Buy Me A Coffee" 
-       width="180">
-</a>
-
-</p>
-
----
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500" />
