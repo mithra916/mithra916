@@ -8,14 +8,27 @@
 </p>
 
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/logamithra916">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" height="35" />
+  </a>
+  &nbsp;
+  <a href="mailto:logamithra09@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="35" height="35" />
+  </a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/_tresspasser_">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+         height="35" alt="Buy Me a Coffee" />
+  </a>
+</p>
+
+
 ## About Me
 
 - Aspiring Software Developer interested in backend development and IT infrastructure.
 - Exploring Linux administration, DevOps, and cybersecurity.
 - Learning through hands-on projects and open-source contributions.
-
-
----
 
 
 ## Open Source Contributions
@@ -38,15 +51,13 @@
 [View Repository](https://github.com/jsksjosk199-lang/readme-replay)
 
 
----
-
 ## Tech Stack 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,vscode,postman,mysql" />
 </p>
 
----
+
 <h2 align="center">Github Stats</h2>
 
 <p align="center">
@@ -56,7 +67,7 @@
 
 ---
 
-<h2 align="center">Connect with Me</h2>
+## Connect with Me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/logamithra916">
