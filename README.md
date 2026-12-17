@@ -7,24 +7,6 @@
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
 </p>
 
-
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/logamithra916" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="50" height="50" style="display:block;" />
-  </a>
-  <a href="https://medium.com/@loga2480.g" style="text-decoration:none;">
-    <img src="https://img.icons8.com/ios-filled/50/000000/medium-logo.png" width="50" height="50" style="display:block;" />
-  </a>
-  <a href="mailto:logamithra09@gmail.com" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=gmail" width="50" height="50" style="display:block;" />
-  </a>
-  <a href="https://buymeacoffee.com/_tresspasser_" style="text-decoration:none;">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" style="display:block;" alt="Buy Me a Coffee" />
-  </a>
-</p>
-
-
 ## About Me
 
 - Aspiring Software Developer interested in backend development and IT infrastructure.
@@ -50,6 +32,29 @@
 - **Status:** Maintainer acknowledged testing contribution; issue closed.
 
 [View Repository](https://github.com/jsksjosk199-lang/readme-replay)
+
+
+
+<table>
+  <tr>
+    <td width="65%" valign="top">
+
+      **1. FYA – Cookie Security Check Improvement**
+      - Improved cookie security checks and CWE mappings.
+      - Updated tests and documentation.
+      - **Status:** Merged.
+
+      **2. Readme Replay – Testing & Validation**
+      - Tested Readme Replay in an interactive Codex CLI session.
+      - Verified README code-fence replay using pinned commits.
+      - **Status:** Maintainer acknowledged contribution; issue closed.
+
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/af212da4-8588-4d7c-8400-16e56f2746a0" width="250">
+    </td>
+  </tr>
+</table>
 
 
 ## Tech Stack 
