@@ -1,4 +1,4 @@
-<h1 align="center">  Hi 👋, </h1>
+<h1 align="center">  Hi I'm Loga Mithra👋 </h1>
 <p align="center">
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
@@ -6,46 +6,34 @@
 </p>
 
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&pause=1000&color=000000&center=true&vCenter=true&width=600&height=50&lines=SOFTWARE+DEVELOPER;PYTHON+DEVELOPER;LINUX+ADMINISTRATOR;ASPIRING+CYBERSECURITY+ANALYST;OPEN+SOURCE+CONTRIBUTOR;CTF+PLAYER;DEVOPS+LEARNER" alt="Typing SVG" />
-  </a>
-</p>
+### About Me
 
+- Aspiring Software Developer interested in backend development and IT infrastructure.
+- Exploring Linux administration, DevOps, and cybersecurity.
+- Learning through hands-on projects and open-source contributions.
 
-<h2 align="center">About Me</h2>
-<div align="left">
-
-
-- Aspiring Software Developer with an interest in Backend Development and IT Infrastructure
-- Building backend applications and REST APIs using Python
-- Hands-on experience with Linux Administration, system troubleshooting, and Bash scripting
-- Exploring DevOps practices, CI/CD pipelines, and infrastructure automation
-- Passionate about Cybersecurity, application security, and vulnerability analysis
-- Currently strengthening Data Structures & Algorithms (DSA) using Python
-- Exploring networking concepts and security tools such as Nmap and Wireshark
-- Building projects focused on software development, cybersecurity, and system administration
-- Interested in open-source contributions and continuous learning
-
-
-</div>
 
 ---
 
-<h2 align="center">Open Source Contributions</h2>
-<div align="left">
 
-### FYA – Cookie Security Check Improvement
+### Open Source Contributions
 
-- Contributed to [FYA](https://github.com/ayam04/fya), an open-source security scanning project.
-- Improved the existing `web.insecure_cookies` check.
-- Added separate findings for missing or misconfigured `HttpOnly`, `Secure`, and `SameSite` cookie attributes.
-- Improved CWE mapping for cookie security findings.
-- Updated tests and documentation based on maintainer feedback.
+**1. FYA – Cookie Security Check Improvement**
 
-**Status:** Merged  
+- Improved cookie security checks and CWE mappings.
+- Updated tests and documentation.
+- **Status:** Merged.
 
-</div>
+[View Repository](https://github.com/ayam04/fya)
+
+**2. Readme Replay – Testing & Validation**
+
+- Tested Readme Replay in an interactive Codex CLI session on Ubuntu (WSL2).
+- Verified README code-fence replay using pinned commits.
+- Confirmed successful execution and expected output.
+- **Status:** Maintainer acknowledged testing contribution; issue closed.
+
+[View Repository](https://github.com/jsksjosk199-lang/readme-replay)
 
 
 ---
