@@ -53,10 +53,8 @@
 
 
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500" />
-</p>
-
-<p align="center">
-  <b><i>Focused on learning, building, and improving one step at a time</i></b>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500">
+<br><br>
+<p align="left">
+  <i>Curious mind. Continuous learner. Building, contributing, and growing every day. 🚀</i>
 </p>
