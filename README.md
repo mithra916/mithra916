@@ -6,7 +6,7 @@
 </p>
 
 
-### About Me
+## About Me
 
 - Aspiring Software Developer interested in backend development and IT infrastructure.
 - Exploring Linux administration, DevOps, and cybersecurity.
@@ -16,7 +16,7 @@
 ---
 
 
-### Open Source Contributions
+## Open Source Contributions
 
 **1. FYA – Cookie Security Check Improvement**
 
@@ -38,9 +38,10 @@
 
 ---
 
+## Tech Stack 
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,jira,vscode,postman,mysql" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,vscode,postman,mysql" />
 </p>
 
 ---
