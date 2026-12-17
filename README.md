@@ -71,12 +71,7 @@
 </p>
 
 
-<h4 align="center">Cybersecurity & Networking</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-</p>
+
 
 <h4 align="center">Tools & Platforms</h4>
 <p align="center">
@@ -90,9 +85,6 @@
 <img src="https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg" />
-</p>
 
 ---
 
