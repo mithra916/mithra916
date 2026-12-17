@@ -11,16 +11,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/logamithra916" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" style="display:block;" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="50" height="50" style="display:block;" />
   </a>
   <a href="https://medium.com/@loga2480.g" style="text-decoration:none;">
-    <img src="https://img.icons8.com/ios-filled/50/000000/medium-logo.png" width="40" height="40" style="display:block;" />
+    <img src="https://img.icons8.com/ios-filled/50/000000/medium-logo.png" width="50" height="50" style="display:block;" />
   </a>
   <a href="mailto:logamithra09@gmail.com" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" style="display:block;" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="50" height="50" style="display:block;" />
   </a>
   <a href="https://buymeacoffee.com/_tresspasser_" style="text-decoration:none;">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" style="display:block;" alt="Buy Me a Coffee" />
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" style="display:block;" alt="Buy Me a Coffee" />
   </a>
 </p>
 
