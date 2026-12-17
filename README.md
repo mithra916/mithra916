@@ -56,16 +56,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/logamithra916">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="35" height="35" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" />
   </a>
   <a href="https://medium.com/@loga2480.g">
-    <img src="https://cdn.simpleicons.org/medium/000000" width="35" height="35" />
+    <img src="https://cdn.simpleicons.org/medium/000000" width="40" height="40" />
   </a>
   <a href="mailto:logamithra09@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="35" height="35" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" />
   </a>
   <a href="https://buymeacoffee.com/_tresspasser_">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="35" alt="Buy Me a Coffee" />
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy Me a Coffee" />
   </a>
 </p>
 
