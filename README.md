@@ -44,6 +44,7 @@
   <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,vscode,postman,mysql" />
 </p>
 
+## Github Activity
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mithra916&show_icons=true&theme=tokyonight&hide_border=true"
        width="420" />
