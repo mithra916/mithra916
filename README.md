@@ -46,7 +46,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mithra916&show_icons=true&theme=tokyonight&hide_border=true"
-       width="320" />
+       width="420" />
   <img src="https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true"
        width="420" />
 </p>
