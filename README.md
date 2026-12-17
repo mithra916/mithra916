@@ -39,31 +39,8 @@
 ---
 
 
-<h2 align="center">Technical Skills</h2>
-<h4 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
-</p>
-
-<h4 align="center">Backend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=django,flask,fastapi" />
-</p>
-
-<h4 align="center">Linux & DevOps</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker" />
-  <img src="https://skills.syvixor.com/api/icons?i=jira" 
-  style="background-color: #1e1e1e; padding: 5px; border-radius: 6px;"
-  />
-</p>
-
-
-
-
-<h4 align="center">Tools & Platforms</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,postman,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,jira,vscode,postman,mysql" />
 </p>
 
 ---
