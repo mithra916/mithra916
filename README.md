@@ -1,63 +1,129 @@
-# Hi, I'm Loga Mithra 👋
+
+<h1 align="center">  Hi 👋, I'm Loga Mithra</h1>
+<p align="center">
+<img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
+<img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
+<img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
+</p>
+
 
 <p align="center">
-&#x20; <img width="64" src="[https://pixelflare.cc/iain/gif/penguin-dance.gif](https://pixelflare.cc/iain/gif/penguin-dance.gif)" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&pause=1000&color=000000&center=true&vCenter=true&width=600&height=50&lines=SOFTWARE+DEVELOPER;PYTHON+DEVELOPER;LINUX+ADMINISTRATOR;ASPIRING+CYBERSECURITY+ANALYST;OPEN+SOURCE+CONTRIBUTOR;CTF+PLAYER;DEVOPS+LEARNER" alt="Typing SVG" />
+  </a>
+</p>
+
+
+<h2 align="center">About Me</h2>
+<div align="left">
+
+
+- Aspiring Software Developer with an interest in Backend Development and IT Infrastructure
+- Building backend applications and REST APIs using Python
+- Hands-on experience with Linux Administration, system troubleshooting, and Bash scripting
+- Exploring DevOps practices, CI/CD pipelines, and infrastructure automation
+- Passionate about Cybersecurity, application security, and vulnerability analysis
+- Currently strengthening Data Structures & Algorithms (DSA) using Python
+- Exploring networking concepts and security tools such as Nmap and Wireshark
+- Building projects focused on software development, cybersecurity, and system administration
+- Interested in open-source contributions and continuous learning
+
+
+</div>
+
+---
+
+<h2 align="center">Open Source Contributions</h2>
+<div align="left">
+
+### FYA – Cookie Security Check Improvement
+
+- Contributed to [FYA](https://github.com/ayam04/fya), an open-source security scanning project.
+- Improved the existing `web.insecure_cookies` check.
+- Added separate findings for missing or misconfigured `HttpOnly`, `Secure`, and `SameSite` cookie attributes.
+- Improved CWE mapping for cookie security findings.
+- Updated tests and documentation based on maintainer feedback.
+
+**Status:** Merged  
+
+</div>
+
+
+---
+
+
+<h2 align="center">Technical Skills</h2>
+<h4 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
+
+<h4 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi" />
+</p>
+
+<h4 align="center">Linux & DevOps</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker" />
+  <img src="https://skills.syvixor.com/api/icons?i=jira" 
+  style="background-color: #1e1e1e; padding: 5px; border-radius: 6px;"
+  />
+</p>
+
+
+<h4 align="center">Cybersecurity & Networking</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+</p>
+
+<h4 align="center">Tools & Platforms</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,postman,mysql" />
+</p>
+
+---
+<h2 align="center">Github Stats</h2>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-&#x20; <img src="[https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=600&height=45&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR](https://readme-typing-svg.herokuapp.com?font=Orbitron\&weight=700\&size=22\&pause=1000\&color=000000\&center=true\&vCenter=true\&width=600\&height=45\&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR)" />
+  <img src="https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
-### 👩‍💻 About Me
+---
 
-- Aspiring Software Developer interested in backend development and IT infrastructure.
-- Exploring Linux administration, DevOps, and cybersecurity.
-- Learning through hands-on projects and open-source contributions.
-
-### 🛠️ Tech Stack
+<h2 align="center">Connect with Me</h2>
 
 <p align="center">
-&#x20; <img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql](https://skillicons.dev/icons?i=java,python,js,html,css,mysql)" />
-&#x20; <br/><br/>
-&#x20; <img src="[https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman](https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman)" />
+  <a href="https://www.linkedin.com/in/logamithra916">
+   <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+
+  <a href="mailto:logamithra09@gmail.com">
+     <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+
+  <a href="https://buymeacoffee.com/_tresspasser_">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" 
+       alt="Buy Me A Coffee" 
+       width="180">
+</a>
+
 </p>
 
-### 🌍 Open Source Contributions
+---
 
-**1. FYA – Cookie Security Check Improvement**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500" />
+</p>
 
-- Improved cookie security checks and CWE mappings.
-- Updated tests and documentation.
-- **Status:** Merged.
+<p align="center">
+  <b><i>Focused on learning, building, and improving one step at a time</i></b>
+</p>
 
-[View Contribution](https://github.com/ayam04/fya)
 
-**2. Readme Replay – Testing & Validation**
-
-- Tested Readme Replay in an interactive Codex CLI session on Ubuntu (WSL2).
-- Verified README code-fence replay using pinned commits.
-- Confirmed successful execution and expected output.
-- **Status:** Maintainer acknowledged testing contribution; issue closed.
-
-[View Repository](https://github.com/jsksjosk199-lang/readme-replay) · [View Issue #1](https://github.com/jsksjosk199-lang/readme-replay/issues/1)
-
-### 📊 GitHub Activity
-
-<p align="center">   \<img src="[https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mithra916\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg)" /> \</p>
-
-### 📫 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/logamithra916](https://www.linkedin.com/in/logamithra916)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:logamithra09\@gmail.com">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Learning. Building. Contributing.\</i>
-\</p>
