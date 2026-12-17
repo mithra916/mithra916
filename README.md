@@ -1,4 +1,6 @@
-<h1 align="center">  Hi I'm Loga Mithra👋 </h1>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/c288471c-be67-4fbb-af44-1c63ee9ed280" />
+
+<h1 align="center">  Hi, I'm Loga Mithra👋 </h1>
 <p align="center">
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
 <img width="64" src="https://pixelflare.cc/iain/gif/penguin-dance.gif" />  
