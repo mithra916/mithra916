@@ -9,15 +9,13 @@
 
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/logamithra916">
+  <a href="https://www.linkedin.com/in/logamithra916" style="text-decoration:none; border:0;">
     <img src="https://skillicons.dev/icons?i=linkedin" width="35" height="35" />
   </a>
-  &nbsp;
-  <a href="mailto:logamithra09@gmail.com">
+  <a href="mailto:logamithra09@gmail.com" style="text-decoration:none; border:0;">
     <img src="https://skillicons.dev/icons?i=gmail" width="35" height="35" />
   </a>
-  &nbsp;
-  <a href="https://buymeacoffee.com/_tresspasser_">
+  <a href="https://buymeacoffee.com/_tresspasser_" style="text-decoration:none; border:0;">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
          height="35" alt="Buy Me a Coffee" />
   </a>
