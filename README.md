@@ -1,12 +1,12 @@
 # Hi, I'm Loga Mithra 👋
 
-\<p align="center">
-&#x20; \<img width="64" src="[https://pixelflare.cc/iain/gif/penguin-dance.gif](https://pixelflare.cc/iain/gif/penguin-dance.gif)" />
-\</p>
+<p align="center">
+&#x20; <img width="64" src="[https://pixelflare.cc/iain/gif/penguin-dance.gif](https://pixelflare.cc/iain/gif/penguin-dance.gif)" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=600&height=45&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR](https://readme-typing-svg.herokuapp.com?font=Orbitron\&weight=700\&size=22\&pause=1000\&color=000000\&center=true\&vCenter=true\&width=600\&height=45\&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=600&height=45&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR](https://readme-typing-svg.herokuapp.com?font=Orbitron\&weight=700\&size=22\&pause=1000\&color=000000\&center=true\&vCenter=true\&width=600\&height=45\&lines=SOFTWARE+DEVELOPER;LINUX+%26+INFRASTRUCTURE+ENTHUSIAST;OPEN+SOURCE+CONTRIBUTOR)" />
+</p>
 
 ### 👩‍💻 About Me
 
@@ -16,11 +16,11 @@
 
 ### 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql](https://skillicons.dev/icons?i=java,python,js,html,css,mysql)" />
-&#x20; \<br/>\<br/>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman](https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://skillicons.dev/icons?i=java,python,js,html,css,mysql](https://skillicons.dev/icons?i=java,python,js,html,css,mysql)" />
+&#x20; <br/><br/>
+&#x20; <img src="[https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman](https://skillicons.dev/icons?i=linux,bash,nginx,git,github,docker,flask,vscode,postman)" />
+</p>
 
 ### 🌍 Open Source Contributions
 
@@ -43,7 +43,7 @@
 
 ### 📊 GitHub Activity
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mithra916\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">   \<img src="[https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mithra916\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 \<p align="center">   \<img src="[https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mithra916/mithra916/output/github-contribution-grid-snake-dark.svg)" /> \</p>
 
