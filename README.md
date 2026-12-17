@@ -52,7 +52,7 @@
        width="420" />
 </p>
 
-<h3 align="center">🤝 Connect With Me</h3>
+<h3 align="center"> Connect With Me</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/logamithra916">
@@ -68,6 +68,9 @@
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy Me a Coffee" />
   </a>
 </p>
+
+<img align="center" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500">
+<br><br>
 
 <p align="center">
   <i>Curious mind. Continuous learner. Building, contributing, and growing every day. 🚀</i>
