@@ -45,10 +45,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mithra916&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mithra916&show_icons=true&theme=tokyonight&hide_border=true"
+       width="420" />
+  <img src="https://streak-stats.demolab.com?user=mithra916&theme=tokyonight&hide_border=true"
+       width="420" />
 </p>
-
 
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500">
 <br><br>
