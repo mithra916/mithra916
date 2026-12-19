@@ -41,7 +41,11 @@
 ## Tech Stack 
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,github actions,jira,docker,vscode,postman,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,githubactions,jira,docker,vscode,postman,mysql" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
 ## Github Activity
