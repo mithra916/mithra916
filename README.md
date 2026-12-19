@@ -41,7 +41,7 @@
 ## Tech Stack 
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,docker,vscode,postman,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,django,flask,fastapi,linux,bash,nginx,git,github,github actions,jira,docker,vscode,postman,mysql" />
 </p>
 
 ## Github Activity
